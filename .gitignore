@@ -1,0 +1,6 @@
+.netlify/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+applications.sqlite3
